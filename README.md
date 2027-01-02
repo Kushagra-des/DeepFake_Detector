@@ -8,12 +8,6 @@
 
 ---
 
-## License
-
-This project is intended for educational purposes as part of a minor project in the CSE (AI-ML) curriculum.
-
----
-
 ## Acknowledgements
 
 - Ultralytics YOLO
@@ -50,4 +44,11 @@ For any suggestions or contributions, feel free to open an issue or submit a pul
 
 ---
 
-**Developed as a Minor Project for CSE (AI-ML).**
+**Developed as a Minor Project for CSE (AI-ML) in JAYPEE UNIVERSTY OF ENGIEERING & TECHNOLOGY GUNA.**
+
+---
+## License
+
+This project is intended for educational purposes as part of a minor project in the CSE (AI-ML) curriculum.
+
+---
